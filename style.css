@@ -1,0 +1,82 @@
+
+/* ML Prediction Studio - Neon Blue Edition */
+
+.stApp {
+    background:
+        radial-gradient(circle at 80% 10%, #082f5f 0%, transparent 35%),
+        linear-gradient(135deg, #020617, #030712, #000000);
+
+    color: #e0f2fe;
+}
+
+/* Main headings */
+h1, h2, h3 {
+    color: #38bdf8 !important;
+    text-shadow: 0 0 12px #0284c7;
+}
+
+/* Paragraphs */
+p, label {
+    color: #dbeafe;
+}
+
+/* Main container */
+.block-container {
+    padding-top: 2rem;
+    padding-bottom: 3rem;
+}
+
+/* Buttons */
+.stButton button {
+    background: linear-gradient(90deg, #0284c7, #2563eb);
+    color: white;
+    border: 1px solid #38bdf8;
+    border-radius: 12px;
+    padding: 12px 20px;
+    font-weight: bold;
+    box-shadow: 0 0 15px #0284c766;
+    transition: all 0.3s ease;
+}
+
+.stButton button:hover {
+    box-shadow: 0 0 25px #0ea5e9;
+    transform: translateY(-2px);
+}
+
+/* Metric cards */
+div[data-testid="stMetric"] {
+    background: linear-gradient(145deg, #071a35, #0b1120);
+    border: 1px solid #0284c7;
+    border-radius: 15px;
+    padding: 20px;
+    box-shadow: 0 0 12px #0284c733;
+}
+
+/* Metric values */
+div[data-testid="stMetricValue"] {
+    color: #38bdf8;
+}
+
+/* Slider accent */
+.stSlider {
+    accent-color: #0ea5e9;
+}
+
+/* Dividers */
+hr {
+    border-color: #075985;
+}
+
+/* Input fields */
+.stNumberInput input,
+.stTextInput input {
+    background: #071a35;
+    color: #ffffff;
+    border: 1px solid #0284c7;
+    border-radius: 8px;
+}
+
+/* Success message */
+div[data-testid="stAlert"] {
+    border-radius: 12px;
+}
